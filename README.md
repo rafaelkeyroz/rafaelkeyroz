@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="60%" valign="top">
 <h1>I'm Rafael Queiroz</h1>
 <p>Software Engineering student focused on backend development and cybersecurity.</p>
 <p><b>Stack:</b> Python · SQL · MySQL · Bash · Linux · Windows · Git</p>
@@ -16,7 +16,7 @@
 <p>I want to become an offensive security engineer who builds his own tools, combining strong software engineering with a deep understanding of how systems are attacked.</p>
 <p>As AI becomes part of every system, I see security and artificial intelligence converging. My goal is to work at that intersection, securing AI-driven systems and using AI to make security work faster and smarter.</p>
 </td>
-<td width="50%" valign="top">
+<td width="40%" valign="top">
 <img src="profile.jpg" width="100%">
 </td>
 </tr>
