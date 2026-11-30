@@ -17,7 +17,7 @@
 <p>As AI becomes part of every system, I see security and artificial intelligence converging. My goal is to work at that intersection, securing AI-driven systems and using AI to make security work faster and smarter.</p>
 </td>
 <td width="40%" valign="top">
-<img src="profile.jpg" width="100%">
+<img src="profile.jpg" width="100%" height="640">
 </td>
 </tr>
 </table>
