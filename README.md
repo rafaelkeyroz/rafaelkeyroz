@@ -1,7 +1,5 @@
-<img src="banner.gif" width="100%">
-
-<h1>hi, i'm rafael</h1>
-<p>software engineering student from brazil who likes to understand how things work, and sometimes how they break.</p>
+<h1>rafael queiroz</h1>
+<p>i'm a software engineering student from brazil who likes to understand how things work, and sometimes how they break.</p>
 <p>backend · cybersecurity · ai · python · linux</p>
 <p>
 <a href="mailto:queirozrafaeldev@gmail.com">email</a> ·
