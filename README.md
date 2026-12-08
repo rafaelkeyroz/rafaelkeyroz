@@ -1,4 +1,4 @@
-<h1>i'm rafael</h1>
+<h1>keyroz</h1>
 <p>software engineering student from brazil who likes to understand how things work, and sometimes how they break.</p>
 <p>
 <a href="mailto:queirozrafaeldev@gmail.com">email</a> ·
