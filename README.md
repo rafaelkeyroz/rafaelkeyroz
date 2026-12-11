@@ -1,4 +1,4 @@
-<h1>i'm rafael</h1>
+<h2>i'm rafael</h2>
 <p><b>software engineering student</b> @ unipê, brazil.</p>
 <p>building a solid foundation in <b>software development</b>, <b>backend</b>, <b>cybersecurity</b> and <b>ai</b>.</p>
 <p><code>python</code> <code>c</code> <code>sql</code> <code>bash</code> <code>linux</code> <code>git</code></p>
