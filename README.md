@@ -1,5 +1,10 @@
-<h2>i'm rafael</h2>
-<p><b>software engineering student</b> @ unipê, brazil.</p>
-<p>building a solid foundation in <b>software development</b>, <b>backend</b>, <b>cybersecurity</b> and <b>ai</b>.</p>
-<p><code>python</code> <code>c</code> <code>sql</code> <code>bash</code> <code>linux</code> <code>git</code></p>
-<p>open to internship opportunities · more at <a href="https://rafaelkeyroz.github.io">rafaelkeyroz.github.io</a></p>
+## i'm rafael
+
+**software engineering student** @ unipê, brazil.
+
+building a solid foundation in **backend** and **cybersecurity**,
+working toward **ai security** with a focus on **offensive security and red teaming**.
+
+`python` `sql` `linux` `git`
+
+open to internship opportunities · more at [rafaelkeyroz.github.io](https://rafaelkeyroz.github.io)
