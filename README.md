@@ -6,6 +6,6 @@ building a solid foundation in **backend** and **cybersecurity**,
 
 working toward **ai security** with a focus on **offensive security and red teaming**.
 
-`python` `sql` `linux` `git`
+`python` `sql` `linux` `git` `generative ai`
 
 open to internship opportunities
