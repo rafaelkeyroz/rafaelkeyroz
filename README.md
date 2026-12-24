@@ -8,4 +8,4 @@ working toward **ai security** with a focus on **offensive security and red team
 
 `python` `sql` `linux` `git`
 
-open to internship opportunities · more at [rafaelkeyroz.github.io](https://rafaelkeyroz.github.io)
+open to internship opportunities
